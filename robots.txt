@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://tuannx.github.io/sitemap.xml
+
+# Public agent brief: https://tuannx.github.io/llms.txt
